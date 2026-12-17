@@ -1,0 +1,6 @@
+{
+  "name": "VAHAAN CARE",
+  "description": "VAHAAN CARE connects riders and vehicle owners with nearby independent mechanics for emergency roadside breakdown assistance and scheduled vehicle servicing. Fix It Fast, Fix It Right.",
+  "requestFramePermissions": ["geolocation"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
